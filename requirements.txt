@@ -1,0 +1,20 @@
+# Core pipeline
+numpy
+pandas
+scikit-learn
+catboost
+psutil
+ipython
+
+# Research and visualization
+optuna
+matplotlib
+seaborn
+joblib
+pyarrow
+
+# Neural and alternative model experiments
+torch
+sentence-transformers
+xgboost
+lightgbm
