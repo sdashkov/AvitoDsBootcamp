@@ -1,4 +1,3 @@
-# AvitoDsBootcamp
 # Avito Search Ranking
 
 Исследовательский проект по ранжированию объявлений в поисковой выдаче в рамках отбора на Avito DS Bootcamp (Classic ML + LLM).
