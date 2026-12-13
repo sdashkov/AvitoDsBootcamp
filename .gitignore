@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+data/
+*.csv
+*.csv.gz
+*.parquet
+
+# Models and artifacts
+*.cbm
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.db
+artifacts/
+catboost_info/
+
+# Submissions
+submission*.csv
+submission*.txt
+packed_sample_submission.*
+
+# IDE
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
